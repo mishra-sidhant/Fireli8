@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://fire/hearth.gd" id="1"]
+
+[node name="Hearth" type="Node3D"]
+script = ExtResource("1")

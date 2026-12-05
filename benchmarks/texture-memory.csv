@@ -1,0 +1,41 @@
+renderer,fuel,form,animation_texture_bytes,renderer_texture_bytes
+ref,Wood,Anchored,80216064,211425792
+ref,Wood,Jet,81395712,212212224
+ref,Wood,Fireball,77693952,209607168
+ref,Wood,Ground line,80216064,211425792
+ref,Wood,Blast,117293056,246929920
+ref,Petrol,Anchored,85008384,215996928
+ref,Petrol,Jet,81395712,212212224
+ref,Petrol,Fireball,77693952,209607168
+ref,Petrol,Ground line,80216064,211425792
+ref,Petrol,Blast,117293056,246929920
+ref,Gas,Anchored,72351744,201988608
+ref,Gas,Jet,81395712,212212224
+ref,Gas,Fireball,77693952,209607168
+ref,Gas,Ground line,80216064,211425792
+ref,Gas,Blast,117293056,246929920
+ref,Cloth,Anchored,88571904,218208768
+ref,Cloth,Jet,81395712,212212224
+ref,Cloth,Fireball,77693952,209607168
+ref,Cloth,Ground line,80216064,211425792
+ref,Cloth,Blast,117293056,246929920
+opt,Wood,Anchored,56623104,188094976
+opt,Wood,Jet,24772608,157424128
+opt,Wood,Fireball,21070848,154819072
+opt,Wood,Ground line,23592960,156637696
+opt,Wood,Blast,60669952,192141824
+opt,Petrol,Anchored,28385280,161208832
+opt,Petrol,Jet,24772608,157424128
+opt,Petrol,Fireball,21070848,154819072
+opt,Petrol,Ground line,23592960,156637696
+opt,Petrol,Blast,60669952,192141824
+opt,Gas,Anchored,15728640,147200512
+opt,Gas,Jet,24772608,157424128
+opt,Gas,Fireball,21070848,154819072
+opt,Gas,Ground line,23592960,156637696
+opt,Gas,Blast,60669952,192141824
+opt,Cloth,Anchored,31948800,163420672
+opt,Cloth,Jet,24772608,157424128
+opt,Cloth,Fireball,21070848,154819072
+opt,Cloth,Ground line,23592960,156637696
+opt,Cloth,Blast,60669952,192141824

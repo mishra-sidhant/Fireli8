@@ -1,0 +1,89 @@
+source,fuel,form,median_gpu_ms_saved,median_wall_ms_saved
+final-pairs-1080,Wood,Anchored,0.096,0.0965
+final-pairs-1080,Wood,Jet,0.0495,0.0465
+final-pairs-1080,Wood,Fireball,0.0145,0.015
+final-pairs-1080,Wood,Ground line,0.0735,0.071
+final-pairs-1080,Wood,Blast,0.079,0.079
+final-pairs-1080,Petrol,Anchored,0.1555,0.1545
+final-pairs-1080,Petrol,Jet,0.04,0.0405
+final-pairs-1080,Petrol,Fireball,0.0115,0.009
+final-pairs-1080,Petrol,Ground line,0.071,0.07
+final-pairs-1080,Petrol,Blast,0.081,0.0795
+final-pairs-1080,Gas,Anchored,0.044,0.043
+final-pairs-1080,Gas,Jet,0.0315,0.03
+final-pairs-1080,Gas,Fireball,0.0085,0.0095
+final-pairs-1080,Gas,Ground line,0.0455,0.0465
+final-pairs-1080,Gas,Blast,0.055,0.058
+final-pairs-1080,Cloth,Anchored,0.0395,0.0405
+final-pairs-1080,Cloth,Jet,0.03,0.0305
+final-pairs-1080,Cloth,Fireball,0.0045,0.007
+final-pairs-1080,Cloth,Ground line,0.0395,0.039
+final-pairs-1080,Cloth,Blast,0.0595,0.056
+final-pairs-2160,Wood,Anchored,0.44,0.448
+final-pairs-2160,Wood,Jet,0.211,0.1965
+final-pairs-2160,Wood,Fireball,0.0745,0.0365
+final-pairs-2160,Wood,Ground line,0.315,0.3125
+final-pairs-2160,Wood,Blast,0.314,0.334
+final-pairs-2160,Petrol,Anchored,0.6715,0.667
+final-pairs-2160,Petrol,Jet,0.1985,0.197
+final-pairs-2160,Petrol,Fireball,0.074,0.064
+final-pairs-2160,Petrol,Ground line,0.193,0.257
+final-pairs-2160,Petrol,Blast,0.331,0.345
+final-pairs-2160,Gas,Anchored,0.2045,0.199
+final-pairs-2160,Gas,Jet,0.148,0.1495
+final-pairs-2160,Gas,Fireball,0.03,0.0495
+final-pairs-2160,Gas,Ground line,0.201,0.1975
+final-pairs-2160,Gas,Blast,0.2545,0.253
+final-pairs-2160,Cloth,Anchored,0.182,0.176
+final-pairs-2160,Cloth,Jet,0.148,0.15
+final-pairs-2160,Cloth,Fireball,0.0365,0.026
+final-pairs-2160,Cloth,Ground line,0.1655,0.165
+final-pairs-2160,Cloth,Blast,0.261,0.267
+final-pairs-igpu,Wood,Anchored,3.782,3.8105
+final-pairs-igpu,Wood,Jet,0.266,0.2725
+final-pairs-igpu,Wood,Fireball,0.1575,0.145
+final-pairs-igpu,Wood,Ground line,0.409,0.3915
+final-pairs-igpu,Wood,Blast,1.319,1.321
+final-pairs-igpu,Petrol,Anchored,1.4765,1.421
+final-pairs-igpu,Petrol,Jet,0.26,0.232
+final-pairs-igpu,Petrol,Fireball,0.122,0.136
+final-pairs-igpu,Petrol,Ground line,0.2945,0.2955
+final-pairs-igpu,Petrol,Blast,1.2315,1.277
+final-pairs-igpu,Gas,Anchored,0.2365,0.266
+final-pairs-igpu,Gas,Jet,0.219,0.215
+final-pairs-igpu,Gas,Fireball,0.1075,0.1275
+final-pairs-igpu,Gas,Ground line,0.235,0.2295
+final-pairs-igpu,Gas,Blast,0.7785,0.7785
+final-pairs-igpu,Cloth,Anchored,0.3145,0.327
+final-pairs-igpu,Cloth,Jet,0.2005,0.175
+final-pairs-igpu,Cloth,Fireball,0.111,0.0935
+final-pairs-igpu,Cloth,Ground line,0.161,0.152
+final-pairs-igpu,Cloth,Blast,0.8535,0.8945
+literal-igpu,Wood,Anchored,3.9055,3.7365
+literal-igpu,Wood,Jet,-0.8235,0.3175
+literal-igpu,Wood,Fireball,-0.595,-1.125
+literal-igpu,Wood,Ground line,0.478,0.423
+literal-igpu,Wood,Blast,1.259,1.232
+literal-igpu,Petrol,Anchored,1.4135,1.413
+literal-igpu,Petrol,Jet,-0.8525,-0.942
+literal-igpu,Petrol,Fireball,-0.637,-0.581
+literal-igpu,Petrol,Ground line,0.3635,0.348
+literal-igpu,Petrol,Blast,1.225,1.2395
+literal-igpu,Gas,Anchored,0.2395,0.2045
+literal-igpu,Gas,Jet,-0.2815,-0.296
+literal-igpu,Gas,Fireball,-0.2235,-0.2355
+literal-igpu,Gas,Ground line,0.283,0.25
+literal-igpu,Gas,Blast,0.877,0.9755
+literal-igpu,Cloth,Anchored,0.312,0.341
+literal-igpu,Cloth,Jet,-0.6215,-0.614
+literal-igpu,Cloth,Fireball,-0.4615,-0.4835
+literal-igpu,Cloth,Ground line,0.1815,0.1365
+literal-igpu,Cloth,Blast,0.8745,0.8475
+trim-radeon,Wood,Jet,0.2775,0.4115
+trim-radeon,Wood,Fireball,0.131,0.1315
+trim-radeon,Petrol,Jet,0.2535,-0.9605
+trim-radeon,Petrol,Fireball,0.1305,0.7
+trim-radeon,Gas,Jet,0.218,-0.3705
+trim-radeon,Gas,Fireball,0.0975,0.3575
+trim-radeon,Cloth,Jet,0.2035,0.197
+trim-radeon,Cloth,Fireball,0.1035,0.12
